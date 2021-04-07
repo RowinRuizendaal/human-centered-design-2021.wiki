@@ -32,7 +32,7 @@ Guidance
 
 
 
-![localstorage](https://raw.githubusercontent.com/wiki/RowinRuizendaal/functional-programming/assets/localstorage.png)
+![localstorage](https://raw.githubusercontent.com/wiki/RowinRuizendaal/human-centered-design-2021/img/datepicker.png)
 
 
 
