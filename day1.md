@@ -31,8 +31,11 @@ Guidance
     Home and End keys should move focus to the first and last date of the month.
 
 
+![datepicker](https://raw.githubusercontent.com/wiki/RowinRuizendaal/human-centered-design-2021/img/datepicker-1.png)
 
-![localstorage](https://raw.githubusercontent.com/wiki/RowinRuizendaal/human-centered-design-2021/img/datepicker.png)
+
+
+![datepicker](https://raw.githubusercontent.com/wiki/RowinRuizendaal/human-centered-design-2021/img/datepicker.png)
 
 
 
