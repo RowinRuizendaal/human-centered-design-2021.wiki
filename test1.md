@@ -59,18 +59,18 @@ Prefers to set his choices by default, so he travels more often from Eindhoven a
 
 > On arrival you usually know what time the train will leave from your station, on the return journey you may still get stuck somewhere so that the time changes.
 
-> More of a travel books in a short term
+> More of travel books in a short term
 
-> Making it even simpler, removing from month, year (you can retrieve this with javascript, for example, so that he has to do less work
+> Making it even simpler, removing from the month, year (you can retrieve this with javascript, for example, so that he has to do less work
 
 
 
 ### to-do for prototyping
 
 
-The testing has shown that it should be as simple as possible for Marijn, by which I mean to say that we should not make extra unnecessary steps / designs that are not relative, think of: entering year / month this could be solved by Javascript which automatically looks at the system value what month and what year it is.
+The testing has shown that it should be as simple as possible for Marijn, by which I mean to say that we should not make extra unnecessary steps/designs that are not relative, think of: entering year/month this could be solved by Javascript which automatically looks at the system value what month and what year it is.
 
-Also don't forget to mention, during testing we also had the option to add a progressive disclosure, because of this it was the intention that Marijn went through the prototype step by step, only this is not useful for him because it is too much.
+Also don't forget to mention, during testing we also had the option to add a progressive disclosure, because it was the intention that Marijn went through the prototype step by step, only this is not useful for him because it is too much.
 
 The steps that I am going to take is to make a dark theme travel planner, in which I will use a lot of javascript, such as automatically filling in the year & month so that I take this burden off Marijn.
 
@@ -80,4 +80,4 @@ Adding buttons with default values:
 
 - I want the train from Amsterdam to Eindhoven in an hour
 
-These buttons will redirect Marijn to the [ns](https://www.ns.nl/) website via a URL query, where the information is automaticlly being filled in
+These buttons will redirect Marijn to the [ns](https://www.ns.nl/) website via a URL query, where the information is automatically being filled in
