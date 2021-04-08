@@ -81,3 +81,8 @@ Adding buttons with default values:
 - I want the train from Amsterdam to Eindhoven in an hour
 
 These buttons will redirect Marijn to the [ns](https://www.ns.nl/) website via a URL query, where the information is automaticlly being filled in
+
+
+Proposal color & font:
+
+![Theme](https://raw.githubusercontent.com/wiki/RowinRuizendaal/human-centered-design-2021/img/opzet1.png)
