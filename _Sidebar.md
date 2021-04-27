@@ -10,4 +10,7 @@
 * 📰 [exclusive](https://github.com/RowinRuizendaal/human-centered-design-2021/wiki/exclusive)
 
 
+### **Remote testing**
+* 📰 [do's & dont's](https://github.com/RowinRuizendaal/human-centered-design-2021/wiki/remote-testing)
+
 
