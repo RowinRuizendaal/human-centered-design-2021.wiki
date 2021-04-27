@@ -17,6 +17,14 @@ While it is your turn make sure to write down notes, writing down notes can help
 
 
 
+#### Do's
+
+- Make the test easy to understand
+- Let her/him finish talking before talking again
+
+
+#### Dont's
+- Talk interchangeably or talk quickly
 
 
 
