@@ -6,7 +6,7 @@ Since this is an online event make sure you know how to screen share or send lin
 
 ### Whereby/teams
 
-Where are you going to meet? If teams, maybe something different, make sure you know where you need to be and how late, coming late is a having less input as you can see the other people testing their prototypes with the test person.
+Where are you going to meet? maybe something different, make sure you know where you need to be and how late, coming late is a having less input as you can see the other people testing their prototypes with the test person.
 
 Also, make sure if one person is recording the test or not, if you are recording you can always look the conversation back up and skip through it
 
