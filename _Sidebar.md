@@ -5,4 +5,8 @@
 * 📰 [Test 3](https://github.com/RowinRuizendaal/human-centered-design-2021/wiki/test3)
 
 
+### **Design principles**
+* 📰 [exclusive](https://github.com/RowinRuizendaal/human-centered-design-2021/wiki/exclusive-design-principles.md)
+
+
 
