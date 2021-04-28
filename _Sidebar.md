@@ -6,6 +6,12 @@
 
 
 
+### **Final prototype**
+* 📰 [Final](https://github.com/RowinRuizendaal/human-centered-design-2021/wiki/final-prototype)
+
+### **conclusions**
+* 📰 [conclusions](https://github.com/RowinRuizendaal/human-centered-design-2021/wiki/final-prototype)
+
 ### **Design principles**
 * 📰 [exclusive](https://github.com/RowinRuizendaal/human-centered-design-2021/wiki/exclusive)
 
